@@ -66,7 +66,7 @@ app/
       = template.elem(:message).content
         strong = "Alert type: #{alert_type}"
 ```
-![alert-cached-false](https://gitlab.com/RubyInventory/bemer/uploads/e960b3a0f7389d10b9fb6bd63f1ed357/alert-cached-false.png)
+![alert-cached-false]()
 
 ### С использованием `component_pack` без параметра `cached` (`cached: false`)
 
