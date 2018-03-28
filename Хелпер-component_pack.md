@@ -66,7 +66,7 @@ app/
       = template.elem(:message).content
         strong = "Alert type: #{alert_type}"
 ```
-![alert-cached-false]()
+![alert-cached-false](https://gitlab.com/RubyInventory/bemer/uploads/e960b3a0f7389d10b9fb6bd63f1ed357/alert-cached-false.png)
 
 ### С использованием `component_pack` без параметра `cached` (`cached: false`)
 
@@ -82,7 +82,7 @@ app/
         = template.elem(:message).content
           strong = "Alert type: #{alert_type}"
 ```
-![alert-cached-false](/uploads/e960b3a0f7389d10b9fb6bd63f1ed357/alert-cached-false.png)
+![alert-cached-false](https://gitlab.com/RubyInventory/bemer/uploads/e960b3a0f7389d10b9fb6bd63f1ed357/alert-cached-false.png)
 
 ### С использованием `component_pack` и параметром `cached: true`
 
@@ -96,5 +96,5 @@ app/
           strong = "Alert type: #{alert_type}"
 ```
 
-![alert-cached-true](/uploads/e0336bc9f1b409c783933097faed497f/alert-cached-true.png)
+![alert-cached-true](https://gitlab.com/RubyInventory/bemer/uploads/e0336bc9f1b409c783933097faed497f/alert-cached-true.png)
 
