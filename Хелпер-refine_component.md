@@ -56,7 +56,7 @@ app/
 / Содержимое файла index.html.slim компонента panel
 = define_component bem_cascade: false, tag: :div do |component|
   = component.block :progress, cls: :progress do |progress|
-    = progress.elem :bar, role: :progressbar, cls: :progress_bar
+    = progress.elem :bar, role: :progressbar, cls: :progress_bar, 'aria-valuemin': 0, 'aria-valuemax': 100
 ```
 ## Создание нового компонента на основе существующего
 
@@ -87,13 +87,13 @@ app/
   = template.elem :bar do |bar|
     = bar.add_cls :progress_bar_striped, :active
     = bar.specify(->(node) { node.first? }) do |first_bar|
-      = first_bar.add_attrs 'aria-valuenow': 20, 'aria-valuemin': 0, 'aria-valuemax': 100, style: 'width: 20%'
+      = first_bar.add_attrs 'aria-valuenow': 20, style: 'width: 20%'
       = first_bar.add_cls :progress_bar_danger
     = bar.specify(->(node) { node.position.eql?(2) }) do |middle_bar|
-      = middle_bar.add_attrs 'aria-valuenow': 30, 'aria-valuemin': 0, 'aria-valuemax': 100, style: 'width: 30%'
+      = middle_bar.add_attrs 'aria-valuenow': 30, style: 'width: 30%'
       = middle_bar.add_cls :progress_bar_warning
     = bar.specify(->(node) { node.last? }) do |last_bar|
-      = last_bar.add_attrs 'aria-valuenow': 40, 'aria-valuemin': 0, 'aria-valuemax': 100, style: 'width: 40%'
+      = last_bar.add_attrs 'aria-valuenow': 40, style: 'width: 40%'
       = last_bar.add_cls :progress_bar_success
 
 / =>
